@@ -3,8 +3,8 @@ You will need maven, jdk8+, ruby-2.2+ (could be [jruby 9.1.2.0][jruby] which you
 
 
 ```bash
-git clone ...
-cd propane
+git clone ... -b processing-3.2 ... propane-3.2
+cd propane-3.2
 rake
 ```
 
